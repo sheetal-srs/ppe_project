@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+insightface
+onnxruntime-gpu
+numpy
+streamlit   
