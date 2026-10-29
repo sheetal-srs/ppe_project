@@ -247,3 +247,5 @@ and both Streamlit apps from the project root to use the same database.
 | `faces_db/` | Face enrollment photos, grouped by `ID_Name` folders |
 | `models/` | PPE model weights |
 | `attendance.db` | SQLite people and daily attendance database |
+
+
